@@ -1,0 +1,9 @@
+Feature: Smart Search (E-Commerce)
+
+Acceptance Criteria:
+
+1. Search results appear after typing at least 3 characters
+2. Suggestions update dynamically
+3. Clicking suggestion opens product page
+4. Show "No products found" if no result
+5. Search must support special characters
